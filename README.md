@@ -66,6 +66,6 @@ docker-compose up -d --build
 4. После перезапуска контейнеров данные в PostgreSQL не пропадают.
 5. GitHub Actions делает deploy при push в `main`.
 
-## Команды на сервере
+
 
 
