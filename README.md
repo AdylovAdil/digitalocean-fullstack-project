@@ -68,10 +68,4 @@ docker-compose up -d --build
 
 ## Команды на сервере
 
-```bash
-ssh root@YOUR_SERVER_IP
-git clone https://github.com/ваш-username/ваш-проект.git
-cd ваш-проект
-docker-compose up -d --build
-docker ps
-```
+
