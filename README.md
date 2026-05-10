@@ -64,7 +64,7 @@ docker-compose up -d --build
 2. `http://IP` открывает frontend.
 3. `http://IP/api/health` отвечает JSON.
 4. После перезапуска контейнеров данные в PostgreSQL не пропадают.
-5. GitHub Actions делает deploy при push в `main`.
+
 
 
 
